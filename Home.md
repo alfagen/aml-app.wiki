@@ -1,0 +1,2 @@
+Процессинг - https://docs.google.com/drawings/d/1b2SxF3FCrzJxneAoikURUDzNjQUQAlRdeXp9cSPCzKc/edit
+Регистрация клиента - https://docs.google.com/drawings/d/1dGPCkthuA8g9fL2n3Fc_L67f-0q73olDsVmqMC7NUJQ/edit
